@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refúgio da Gaby</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="heart-loader">🤍</div>
+    <p>Preparando um lugar especial para você...</p>
+    <div class="loadbar"><span></span></div>
+  </div>
+
+  <main id="app" class="app hidden">
+    <aside class="progress-panel">
+      <div class="brand">Refúgio da Gaby</div>
+      <div class="progress-line"><span id="progressFill"></span></div>
+      <small id="progressText">Capítulo 1 de 13</small>
+    </aside>
+
+    <section class="screen active" data-title="Boas-vindas">
+      <div class="hero glow-card">
+        <span class="eyebrow">feito com carinho por Rafihx</span>
+        <h1>Bem-vinda de volta, Gaby. 🤍</h1>
+        <p>É bom ter você aqui outra vez. Este lugar foi criado para ser um pequeno refúgio quando o mundo parecer barulhento demais.</p>
+        <p>Aqui você não precisa provar que é forte o tempo todo. Você pode apenas respirar, existir e lembrar o quanto é importante.</p>
+        <button class="btn next">Começar a jornada</button>
+      </div>
+    </section>
+
+    <section class="screen" data-title="Corredor">
+      <div class="corridor">
+        <h2>Cada porta guarda algo que eu gostaria de dizer pessoalmente.</h2>
+        <p>Por alguns minutos, deixa o peso lá fora. Caminha comigo por esse refúgio.</p>
+        <div class="doors">
+          <div class="door-card">Cuidado</div>
+          <div class="door-card">Paz</div>
+          <div class="door-card">Amor</div>
+        </div>
+        <button class="btn next">Abrir a próxima porta</button>
+      </div>
+    </section>
+
+    <section class="screen" data-title="Peso invisível">
+      <div class="two-col">
+        <div>
+          <span class="eyebrow">o peso que ninguém vê</span>
+          <h2>Nem todo peso aparece por fora.</h2>
+          <p>Às vezes você sorri, trabalha, conversa e segue... mas por dentro parece que a semana inteira resolveu morar em você.</p>
+          <p>Clique nas partes para revelar mensagens feitas para acolher cada pedacinho desse cansaço.</p>
+        </div>
+        <div class="body-map">
+          <button data-body="Cabeça">🧠 Cabeça</button>
+          <button data-body="Peito">🤍 Peito</button>
+          <button data-body="Ombros">💪 Ombros</button>
+          <button data-body="Mãos">🤲 Mãos</button>
+          <button data-body="Pés">🦶 Pés</button>
+        </div>
+      </div>
+      <div id="bodyMessage" class="message-box">Toque em uma parte para receber uma mensagem.</div>
+      <button class="btn next locked" id="bodyNext">Continuar</button>
+    </section>
+
+    <section class="screen" data-title="Dias difíceis">
+      <span class="eyebrow">eu percebo</span>
+      <h2>Mesmo quando você tenta esconder, eu percebo.</h2>
+      <div class="cards reveal-cards">
+        <button>Cansaço</button>
+        <button>Ansiedade</button>
+        <button>Estresse</button>
+        <button>Dúvidas</button>
+        <button>Medo</button>
+        <button>Exaustão</button>
+      </div>
+      <div id="cardMessage" class="message-box">Abra um cartão para ler.</div>
+      <button class="btn next">Atravessar a semana</button>
+    </section>
+
+    <section class="screen" data-title="Jogo da semana">
+      <span class="eyebrow">mini jogo</span>
+      <h2>Atravessando a Semana</h2>
+      <p>Escolha uma atitude para cada dia. Não existe escolha errada: todas são formas de continuar com carinho.</p>
+      <div id="weekGame" class="game-card"></div>
+      <button class="btn next locked" id="gameNext">Receber medalha final</button>
+    </section>
+
+    <section class="screen" data-title="Jardim">
+      <span class="eyebrow">jardim da Gaby</span>
+      <h2>Plante carinho. Veja florescer.</h2>
+      <div class="garden" id="garden"></div>
+      <div id="gardenMessage" class="message-box">Toque nas sementes para fazer nascer algo bonito.</div>
+      <button class="btn next locked" id="gardenNext">Entrar nos baús</button>
+    </section>
+
+    <section class="screen" data-title="Baús">
+      <span class="eyebrow">baús do coração</span>
+      <h2>Cada baú guarda uma surpresa.</h2>
+      <div class="chests" id="chests"></div>
+      <div id="chestMessage" class="message-box">Abra um baú.</div>
+      <button class="btn next locked" id="chestNext">Montar o coração</button>
+    </section>
+
+    <section class="screen" data-title="Quebra-cabeça">
+      <span class="eyebrow">reconstruindo o coração</span>
+      <h2>Peça por peça, tudo pode voltar a bater com calma.</h2>
+      <div class="puzzle" id="puzzle"></div>
+      <div id="puzzleMessage" class="message-box">Clique nas peças para completar o coração.</div>
+      <button class="btn next locked" id="puzzleNext">Olhar o céu</button>
+    </section>
+
+    <section class="screen" data-title="Céu">
+      <span class="eyebrow">céu da esperança</span>
+      <h2>Toque nas estrelas.</h2>
+      <div class="sky" id="sky"></div>
+      <div id="skyMessage" class="message-box">Cada estrela guarda uma frase.</div>
+      <button class="btn next locked" id="skyNext">Ver a árvore</button>
+    </section>
+
+    <section class="screen" data-title="Árvore">
+      <span class="eyebrow">árvore da Gaby</span>
+      <h2>Mesmo nos dias difíceis, você continua florescendo.</h2>
+      <div class="tree" id="tree"></div>
+      <div id="treeMessage" class="message-box">Clique nas folhas para revelar suas qualidades.</div>
+      <button class="btn next locked" id="treeNext">Ver o amanhecer</button>
+    </section>
+
+    <section class="screen sunrise" data-title="Amanhecer">
+      <h2>Depois da noite, sempre existe um novo começo.</h2>
+      <p>Talvez nem tudo fique leve de uma vez. Mas um dia de cada vez também é caminho.</p>
+      <button class="btn next">Ler a carta final</button>
+    </section>
+
+    <section class="screen" data-title="Carta final">
+      <article class="letter glow-card">
+        <h2>Uma última coisa, Gaby...</h2>
+        <p>Se você ainda está aqui, é porque caminhou por cada cantinho deste lugar. E isso significa muito para mim.</p>
+        <p>Este site nunca teve a intenção de ser perfeito. Ele também nunca teve a intenção de substituir um abraço, um sorriso ou um momento ao seu lado.</p>
+        <p>A única intenção dele sempre foi lembrar você de algo que, às vezes, os dias difíceis tentam esconder.</p>
+        <h3>Você é importante.</h3>
+        <p>Mais importante do que imagina. Mais forte do que acredita. Mais especial do que consegue enxergar quando está cansada.</p>
+        <p>Lembre-se de todas as vezes em que conseguiu continuar mesmo sem ter forças. Descansar não significa desistir. Sentir não faz de você fraca.</p>
+        <p>Você nunca precisará enfrentar tudo sozinha. Eu espero estar ao seu lado nos dias bons, nos dias difíceis e nos dias comuns.</p>
+        <p>Porque amar você não depende do momento. Depende apenas de você ser quem é.</p>
+        <button class="btn next">Encerrar com carinho</button>
+      </article>
+    </section>
+
+    <section class="screen" data-title="Ótimo dia">
+      <div class="final glow-card">
+        <h2>☀️ Tenha um ótimo dia, Gaby.</h2>
+        <p>Que hoje você encontre paz onde houver preocupação, calma onde houver ansiedade, descanso onde houver cansaço e felicidade até nas pequenas coisas.</p>
+        <p>Feche esta página com um sorriso, mesmo que ele seja pequeno. Respire fundo, beba água, alongue os ombros e siga sabendo que existe alguém que acredita muito em você.</p>
+        <p>Este pequeno refúgio continuará esperando por você sempre que precisar.</p>
+        <button class="btn next">Ver pós-créditos</button>
+      </div>
+    </section>
+
+    <section class="screen credits" data-title="Pós-créditos">
+      <div id="creditsText">
+        <h2>Ei...</h2>
+        <p>Se você chegou até aqui, obrigado por dedicar um pedacinho do seu tempo a este lugar.</p>
+        <button class="btn" id="promiseBtn">Promete uma coisa?</button>
+        <p id="promiseText" class="hidden">Cuide de você com o mesmo carinho que eu gostaria de cuidar. Eu tenho muito orgulho da mulher incrível que você é.</p>
+        <h1>Até a próxima, meu amor. 🤍</h1>
+        <small>Feito com todo o carinho por Rafihx • Desde 04/01/2026</small>
+        <button class="btn" id="restart">Recomeçar</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="script.js"></script>
+</body>
+</html>
